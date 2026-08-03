@@ -1,0 +1,39 @@
+/**
+ * ============================================================================
+ * EXPENSE TRACKER PRO — CUSTOM STYLES (style.css)
+ * ============================================================================
+ * Tailwind (loaded via CDN in index.html) handles almost everything.
+ * This file only contains the handful of things Tailwind's utility classes
+ * can't express directly: the custom font import, input focus states,
+ * and scrollbar hiding. Identical to the original <style> block.
+ * ============================================================================
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Kantumruy Pro', sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+.input-field {
+    background-color: #334155;
+    color: white;
+    border: 1px solid #475569;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 8px rgba(99, 102, 241, 0.5);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
